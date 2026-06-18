@@ -1,0 +1,9 @@
+# Configuración básica para desplegar mediante el builder Docker en Vercel
+version: 2
+builds:
+  - src: backend/Dockerfile
+    use: "@vercel/docker"
+
+routes:
+  - src: "/(.*)"
+    dest: "/"
